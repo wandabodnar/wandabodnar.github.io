@@ -552,3 +552,36 @@ footer.footer .nav-footer {
 #quarto-content main#quarto-document-content {
   padding-bottom: 1.25rem;
 }
+
+/* Language switch — national flags */
+
+#quarto-header .nav-link[hreflang] .bi-globe::before {
+  content: none;
+}
+
+#quarto-header .nav-link[hreflang] .bi-globe {
+  display: inline-block;
+  width: 24px;
+  height: 16px;
+  vertical-align: middle;
+  margin-right: 5px;
+  border-radius: 2px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* Hungarian flag */
+#quarto-header .nav-link[hreflang="hu"] .bi-globe {
+  background: linear-gradient(
+    to bottom,
+    #ce2939 0% 33.33%,
+    #ffffff 33.33% 66.67%,
+    #477050 66.67% 100%
+  );
+}
+
+/* British flag */
+#quarto-header .nav-link[hreflang="en"] .bi-globe {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Cdefs%3E%3CclipPath id='t'%3E%3Cpath d='M30 15H60V30ZM30 15V30H0ZM30 15H0V0ZM30 15V0H60Z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cpath fill='%23012169' d='M0 0h60v30H0z'/%3E%3Cpath stroke='%23fff' stroke-width='6' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath stroke='%23c8102e' stroke-width='4' clip-path='url(%23t)' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath stroke='%23fff' stroke-width='10' d='M30 0v30M0 15h60'/%3E%3Cpath stroke='%23c8102e' stroke-width='6' d='M30 0v30M0 15h60'/%3E%3C/svg%3E");
+}
